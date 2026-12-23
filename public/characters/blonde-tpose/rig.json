@@ -1,0 +1,824 @@
+{
+  "schema": 2,
+  "modelName": "blonde-tpose-studio",
+  "version": "1.1.0",
+  "headPivot": [
+    568.0,
+    428.0
+  ],
+  "neckPivot": [
+    568.0,
+    448.0
+  ],
+  "eyeLCenter": [
+    585.5,
+    374.5
+  ],
+  "eyeRCenter": [
+    544.5,
+    374.5
+  ],
+  "mouthCenter": [
+    565.0,
+    412.0
+  ],
+  "bust": {
+    "left": [
+      608,
+      560
+    ],
+    "right": [
+      528,
+      560
+    ],
+    "radius": [
+      42,
+      42
+    ],
+    "amount": 0.75
+  },
+  "headRange": {
+    "x": 1.05,
+    "y": 1.05,
+    "z": 1
+  },
+  "hairHang": 0.92,
+  "faceTurn": {
+    "chinHeight": 1.5,
+    "hairModel": "analytic"
+  },
+  "jawMesh": {
+    "dropPx": 4.92,
+    "pivotY": 408.72,
+    "width": 62.64,
+    "bottomY": 436
+  },
+  "canvasWidth": 1152,
+  "canvasHeight": 1536,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        569.0,
+        345.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/blonde-tpose/parts/back_hair.png",
+      "bounds": {
+        "x": 443,
+        "y": 295,
+        "w": 253,
+        "h": 424
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        505.0,
+        488.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/blonde-tpose/parts/arm_R.png",
+      "bounds": {
+        "x": 30,
+        "y": 462,
+        "w": 492,
+        "h": 75
+      },
+      "visible": true,
+      "opacity": 1,
+      "side": "R"
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        632.0,
+        488.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/blonde-tpose/parts/arm_L.png",
+      "bounds": {
+        "x": 615,
+        "y": 462,
+        "w": 481,
+        "h": 73
+      },
+      "visible": true,
+      "opacity": 1,
+      "side": "L"
+    },
+    {
+      "id": "body_inner",
+      "name": "Body",
+      "nameZh": "身体",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        568.0,
+        680.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/blonde-tpose/parts/body_inner.png",
+      "bounds": {
+        "x": 446,
+        "y": 409,
+        "w": 240,
+        "h": 885
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Neck Shadow",
+      "nameZh": "颈部阴影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        568.0,
+        448.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/neck_shadow.png",
+      "bounds": {
+        "x": 550,
+        "y": 422,
+        "w": 37,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Ear",
+      "nameZh": "右耳",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        530.0,
+        390.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/ear_R.png",
+      "bounds": {
+        "x": 518,
+        "y": 372,
+        "w": 19,
+        "h": 38
+      },
+      "visible": true,
+      "opacity": 1,
+      "side": "R"
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Ear",
+      "nameZh": "左耳",
+      "group": "head",
+      "zIndex": 6,
+      "pivot": [
+        604.0,
+        388.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/ear_L.png",
+      "bounds": {
+        "x": 595,
+        "y": 368,
+        "w": 25,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1,
+      "side": "L"
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸底",
+      "group": "head",
+      "zIndex": 7,
+      "pivot": [
+        568.0,
+        428.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/blonde-tpose/parts/face_base.png",
+      "bounds": {
+        "x": 525,
+        "y": 326,
+        "w": 87,
+        "h": 110
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻子",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        564.5,
+        389.5
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/nose.png",
+      "bounds": {
+        "x": 557.37,
+        "y": 379.09,
+        "w": 15.12,
+        "h": 21.09
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        544.5,
+        374.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 533.7,
+        "y": 371.35,
+        "w": 21.91,
+        "h": 7.62
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        585.5,
+        374.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 574.95,
+        "y": 371.12,
+        "w": 22.15,
+        "h": 7.85
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Iris",
+      "nameZh": "右虹膜",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        544.5,
+        374.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/blonde-tpose/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 539.91,
+        "y": 369.36,
+        "w": 10.43,
+        "h": 10.43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "左虹膜",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        585.5,
+        374.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/blonde-tpose/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 580.69,
+        "y": 369.12,
+        "w": 10.43,
+        "h": 10.43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Highlight",
+      "nameZh": "右高光",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        544.5,
+        374.5
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 545.3,
+        "y": 372.29,
+        "w": 5.39,
+        "h": 4.22
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Highlight",
+      "nameZh": "左高光",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        585.5,
+        374.5
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 583.27,
+        "y": 372.17,
+        "w": 7.27,
+        "h": 4.34
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "右下睫毛",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        544.5,
+        374.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 533.93,
+        "y": 374.98,
+        "w": 22.15,
+        "h": 6.09
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "左下睫毛",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        585.5,
+        374.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 574.48,
+        "y": 374.98,
+        "w": 22.62,
+        "h": 6.09
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "右上睫毛",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        544.5,
+        374.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 529.95,
+        "y": 367.72,
+        "w": 25.78,
+        "h": 9.38
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "左上睫毛",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        585.5,
+        374.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 574.95,
+        "y": 367.72,
+        "w": 25.43,
+        "h": 9.14
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Crease",
+      "nameZh": "右双眼皮",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        544.5,
+        374.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 534.52,
+        "y": 367.84,
+        "w": 19.1,
+        "h": 4.45
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Crease",
+      "nameZh": "左双眼皮",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        585.5,
+        374.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 576.47,
+        "y": 367.72,
+        "w": 19.34,
+        "h": 4.45
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Eye",
+      "nameZh": "右闭眼",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        544.5,
+        374.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 530.3,
+        "y": 367.95,
+        "w": 26.37,
+        "h": 14.3
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Eye",
+      "nameZh": "左闭眼",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        585.5,
+        374.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 574.01,
+        "y": 367.84,
+        "w": 26.37,
+        "h": 14.3
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity",
+      "nameZh": "口腔内壁",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        565.0,
+        412.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/blonde-tpose/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 552.91,
+        "y": 408.27,
+        "w": 25.31,
+        "h": 8.79
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        565.0,
+        412.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 555.38,
+        "y": 409.44,
+        "w": 20.27,
+        "h": 9.26
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上齿",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        565.0,
+        412.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 558.3,
+        "y": 407.68,
+        "w": 14.65,
+        "h": 4.1
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lips",
+      "nameZh": "张嘴唇线",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        565.0,
+        412.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/blonde-tpose/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 550.1,
+        "y": 402.05,
+        "w": 30.82,
+        "h": 23.32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout Mouth",
+      "nameZh": "嘟嘴口型",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        565.0,
+        412.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/blonde-tpose/parts/mouth_pout.png",
+      "bounds": {
+        "x": 551.62,
+        "y": 402.17,
+        "w": 27.77,
+        "h": 21.8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Mouth",
+      "nameZh": "闭嘴微笑",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        565.0,
+        412.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/blonde-tpose/parts/mouth_closed.png",
+      "bounds": {
+        "x": 549.98,
+        "y": 402.88,
+        "w": 30.59,
+        "h": 19.69
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Brow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        544.5,
+        362.5
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/brow_R.png",
+      "bounds": {
+        "x": 534.16,
+        "y": 361.04,
+        "w": 21.91,
+        "h": 4.22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Brow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        584.5,
+        363.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/blonde-tpose/parts/brow_L.png",
+      "bounds": {
+        "x": 573.54,
+        "y": 361.51,
+        "w": 22.5,
+        "h": 4.22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "右鬓发",
+      "group": "hair",
+      "zIndex": 31,
+      "pivot": [
+        518.0,
+        355.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/blonde-tpose/parts/hair_side_R.png",
+      "bounds": {
+        "x": 490,
+        "y": 343,
+        "w": 51,
+        "h": 116
+      },
+      "visible": true,
+      "opacity": 1,
+      "side": "R",
+      "hairMode": "hang"
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "左鬓发",
+      "group": "hair",
+      "zIndex": 32,
+      "pivot": [
+        620.0,
+        355.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/blonde-tpose/parts/hair_side_L.png",
+      "bounds": {
+        "x": 602,
+        "y": 343,
+        "w": 39,
+        "h": 115
+      },
+      "visible": true,
+      "opacity": 1,
+      "side": "L",
+      "hairMode": "hang"
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs",
+      "nameZh": "前发刘海",
+      "group": "hair",
+      "zIndex": 33,
+      "pivot": [
+        568.0,
+        305.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/blonde-tpose/parts/hair_bangs.png",
+      "bounds": {
+        "x": 494,
+        "y": 294,
+        "w": 128,
+        "h": 125
+      },
+      "visible": true,
+      "opacity": 1,
+      "hairMode": "hang"
+    }
+  ]
+}
