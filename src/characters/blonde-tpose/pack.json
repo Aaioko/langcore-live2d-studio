@@ -18,45 +18,246 @@
   },
   "render": {
     "bangsShadow": {
-      "alpha": 0.09,
-      "offsetY": 5.5
+      "alpha": 0.08,
+      "offsetY": 4.5
+    },
+    "noseProfile": false,
+    "lashBend": true,
+    "eyeJelly": {
+      "gain": 0.25
+    },
+    "lashWiggle": 0.15,
+    "eyeGaze": {
+      "irisX": 2.4,
+      "irisUpY": 0.8,
+      "irisDownY": 0.9,
+      "pupilX": 2.4,
+      "pupilUpY": 0.8,
+      "pupilDownY": 0.9,
+      "highlightMainX": 1.1,
+      "highlightMainY": 0.4,
+      "highlightSubX": 0.9,
+      "highlightSubY": 0.4
     }
   },
+  "expressions": [
+    {
+      "id": "default",
+      "name": "Neutral",
+      "nameZh": "默认",
+      "accent": "#D4A574",
+      "description": "3D 写实比例自然待机表情",
+      "params": {
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0.15,
+        "ParamMouthX": 0,
+        "ParamCheekPuff": 0,
+        "ParamCheek": 0.08
+      }
+    },
+    {
+      "id": "happy",
+      "name": "Happy",
+      "nameZh": "开心",
+      "accent": "#3BA0F2",
+      "description": "自然微笑开口笑",
+      "params": {
+        "ParamEyeLOpen": 0.96,
+        "ParamEyeROpen": 0.96,
+        "ParamEyeLSmile": 0.26,
+        "ParamEyeRSmile": 0.26,
+        "ParamBrowLY": 0.32,
+        "ParamBrowRY": 0.32,
+        "ParamBrowLAngle": 0.16,
+        "ParamBrowRAngle": 0.16,
+        "ParamMouthOpenY": 0.72,
+        "ParamMouthForm": 0.82,
+        "ParamMouthFunnel": 0.08,
+        "ParamMouthX": 0,
+        "ParamCheekPuff": 0,
+        "ParamCheek": 0.26
+      }
+    },
+    {
+      "id": "focused",
+      "name": "Focused",
+      "nameZh": "专注",
+      "accent": "#1D2C59",
+      "description": "冷静专注神情",
+      "params": {
+        "ParamEyeLOpen": 0.86,
+        "ParamEyeROpen": 0.86,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.24,
+        "ParamBrowRY": -0.24,
+        "ParamBrowLAngle": -0.3,
+        "ParamBrowRAngle": -0.3,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": -0.22,
+        "ParamMouthPucker": 0.12,
+        "ParamMouthX": 0,
+        "ParamCheekPuff": 0,
+        "ParamCheek": 0.05
+      }
+    },
+    {
+      "id": "amused",
+      "name": "Amused",
+      "nameZh": "俏皮眨眼",
+      "accent": "#6EF24C",
+      "description": "3D 自然单眼眨眼微笑",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0.65,
+        "ParamEyeRSmile": 0.15,
+        "ParamBrowLY": 0.15,
+        "ParamBrowRY": 0.28,
+        "ParamBrowLAngle": 0.18,
+        "ParamBrowRAngle": 0.12,
+        "ParamMouthOpenY": 0.44,
+        "ParamMouthForm": 0.68,
+        "ParamMouthX": 0.06,
+        "ParamCheekPuff": 0,
+        "ParamCheek": 0.22
+      }
+    },
+    {
+      "id": "sleepy",
+      "name": "Sleepy",
+      "nameZh": "困倦",
+      "accent": "#7E93BE",
+      "description": "轻闭双眼微张唇",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0.08,
+        "ParamEyeRSmile": 0.08,
+        "ParamBrowLY": -0.2,
+        "ParamBrowRY": -0.2,
+        "ParamBrowLAngle": 0.28,
+        "ParamBrowRAngle": 0.28,
+        "ParamMouthOpenY": 0.24,
+        "ParamMouthForm": -0.08,
+        "ParamMouthFunnel": 0.22,
+        "ParamMouthX": 0,
+        "ParamCheekPuff": 0,
+        "ParamCheek": 0.14
+      }
+    },
+    {
+      "id": "shy",
+      "name": "Pout / Shy",
+      "nameZh": "鼓腮害羞",
+      "accent": "#F472B6",
+      "description": "轻嘟嘴微红害羞",
+      "params": {
+        "ParamEyeLOpen": 0.94,
+        "ParamEyeROpen": 0.94,
+        "ParamEyeLSmile": 0.18,
+        "ParamEyeRSmile": 0.18,
+        "ParamBrowLY": 0.18,
+        "ParamBrowRY": 0.18,
+        "ParamBrowLAngle": 0.35,
+        "ParamBrowRAngle": 0.35,
+        "ParamMouthOpenY": 0.12,
+        "ParamMouthForm": -0.35,
+        "ParamMouthFunnel": 0.28,
+        "ParamMouthPucker": 0.92,
+        "ParamMouthX": 0,
+        "ParamCheekPuff": 0.22,
+        "ParamCheek": 0.34
+      }
+    },
+    {
+      "id": "surprised",
+      "name": "Starry / Wow",
+      "nameZh": "星芒惊喜",
+      "accent": "#5FD3F3",
+      "description": "睁眼微张 O 型唇",
+      "params": {
+        "ParamEyeLOpen": 1.12,
+        "ParamEyeROpen": 1.12,
+        "ParamEyeLSmile": 0.08,
+        "ParamEyeRSmile": 0.08,
+        "ParamBrowLY": 0.62,
+        "ParamBrowRY": 0.62,
+        "ParamBrowLAngle": 0.22,
+        "ParamBrowRAngle": 0.22,
+        "ParamMouthOpenY": 0.72,
+        "ParamMouthForm": -0.15,
+        "ParamMouthFunnel": 0.82,
+        "ParamMouthPucker": 0.35,
+        "ParamMouthX": 0,
+        "ParamCheekPuff": 0,
+        "ParamCheek": 0.2
+      }
+    },
+    {
+      "id": "smug",
+      "name": "Smug",
+      "nameZh": "得意坏笑",
+      "accent": "#A78BFA",
+      "description": "微眯眼自信浅笑",
+      "params": {
+        "ParamEyeLOpen": 0.78,
+        "ParamEyeROpen": 0.74,
+        "ParamEyeLSmile": 0.2,
+        "ParamEyeRSmile": 0.2,
+        "ParamBrowLY": 0.24,
+        "ParamBrowRY": -0.16,
+        "ParamBrowLAngle": -0.22,
+        "ParamBrowRAngle": -0.1,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0.62,
+        "ParamMouthX": 0.14,
+        "ParamCheekPuff": 0,
+        "ParamCheek": 0.15
+      }
+    }
+  ],
   "license": "Attribution Non-Commercial (Prior written permission required for commercial use)",
   "i18n": {
     "zh-CN": {
       "name": "金发女郎",
       "studioTitle": "金发女郎 Studio",
-      "tagline": "自定义立绘 · 34 件原生分层",
-      "featureHint": "支持转头、眨眼、AIUEO 口型同步与双臂肩关节摆动",
+      "tagline": "自定义 3D 立绘 · 34 件原生分层",
+      "featureHint": "针对 3D 比例调校转头、眨眼、AIUEO 口型同步与双臂肩关节",
       "keywords": "金发 blonde tpose 自定义 角色 换角色 switch character"
     },
     "zh-TW": {
       "name": "金髮女郎",
       "studioTitle": "金髮女郎 Studio",
-      "tagline": "自訂立繪 · 34 件原生分層",
-      "featureHint": "支援轉頭、眨眼、AIUEO 口型同步與雙臂肩關節擺動",
+      "tagline": "自訂 3D 立繪 · 34 件原生分層",
+      "featureHint": "針對 3D 比例調校轉頭、眨眼、AIUEO 口型同步與雙臂肩關節",
       "keywords": "金髮 blonde tpose 自訂 角色 換角色 switch character"
     },
     "en": {
       "name": "Blonde Muse",
       "studioTitle": "Blonde Muse Studio",
-      "tagline": "Custom Rig · 34 Native Layers",
-      "featureHint": "Full head turns, blinking, AIUEO lip sync & articulated T-pose arms",
+      "tagline": "Custom 3D Rig · 34 Native Layers",
+      "featureHint": "3D-proportioned head turns, blinking, AIUEO lip sync & articulated arms",
       "keywords": "blonde tpose custom character switch character"
     },
     "ja": {
       "name": "ブロンド・ミューズ",
       "studioTitle": "ブロンド・ミューズ Studio",
-      "tagline": "カスタムリグ · 34パーツ",
-      "featureHint": "頭部回転・まばたき・AIUEOリップシンク・腕の揺れに対応",
+      "tagline": "カスタム 3D リグ · 34パーツ",
+      "featureHint": "3D比率に合わせた頭部回転・まばたき・リップシンク・腕の可動に対応",
       "keywords": "ブロンド blonde tpose カスタム キャラ切替"
     },
     "ko": {
       "name": "블론드 뮤즈",
       "studioTitle": "블론드 뮤즈 Studio",
-      "tagline": "커스텀 리그 · 34파츠",
-      "featureHint": "머리 회전·눈 깜빡임·AIUEO 립싱크·양팔 관절 움직임 지원",
+      "tagline": "커스텀 3D 리그 · 34파츠",
+      "featureHint": "3D 비율 맞춤 머리 회전·눈 깜빡임·AIUEO 립싱크·양팔 관절 지원",
       "keywords": "블론드 blonde tpose 커스텀 캐릭터 전환"
     }
   }
