@@ -30,25 +30,25 @@ const W = 1152;
 const H = 1536;
 const EC_BOUNDS = { x: 516, y: 326, w: 120, h: 120 };
 
-const EYE_R = [544.5, 374.5];
-const EYE_L = [585.5, 374.5];
-const MOUTH_C = [565.0, 412.0];
-const HEAD_PIVOT = [568.0, 428.0];
-const NECK_PIVOT = [568.0, 448.0];
+const EYE_R = [544.6, 375.0];
+const EYE_L = [586.0, 375.0];
+const MOUTH_C = [565.3, 412.2];
+const HEAD_PIVOT = [565.5, 428.0];
+const NECK_PIVOT = [565.5, 448.0];
 
 const FULL_PARTS = [
-  { id: 'back_hair', name: 'Back Hair', nameZh: '后发', group: 'hair', meshCols: 16, meshRows: 14, pivot: [569, 345] },
-  { id: 'arm_R', name: 'Right Arm', nameZh: '右臂', group: 'body', meshCols: 10, meshRows: 14, pivot: [505, 488], side: 'R' },
-  { id: 'arm_L', name: 'Left Arm', nameZh: '左臂', group: 'body', meshCols: 10, meshRows: 14, pivot: [632, 488], side: 'L' },
-  { id: 'body_inner', name: 'Body', nameZh: '身体', group: 'body', meshCols: 16, meshRows: 36, pivot: [568, 680] },
+  { id: 'back_hair', name: 'Back Hair', nameZh: '后发', group: 'hair', meshCols: 16, meshRows: 14, pivot: [565.5, 345] },
+  { id: 'body_inner', name: 'Body', nameZh: '身体', group: 'body', meshCols: 16, meshRows: 36, pivot: [565.5, 780] },
   { id: 'neck_shadow', name: 'Neck Shadow', nameZh: '颈部阴影', group: 'body', meshCols: 6, meshRows: 4, pivot: NECK_PIVOT, clipBy: 'body_inner' },
-  { id: 'ear_R', name: 'Right Ear', nameZh: '右耳', group: 'head', meshCols: 4, meshRows: 4, pivot: [530, 390], side: 'R' },
-  { id: 'ear_L', name: 'Left Ear', nameZh: '左耳', group: 'head', meshCols: 4, meshRows: 4, pivot: [604, 388], side: 'L' },
-  { id: 'face_base', name: 'Face Base', nameZh: '脸底', group: 'head', meshCols: 14, meshRows: 14, pivot: HEAD_PIVOT },
+  { id: 'arm_R', name: 'Right Arm', nameZh: '右臂', group: 'body', meshCols: 10, meshRows: 10, pivot: [494, 486], side: 'R' },
+  { id: 'arm_L', name: 'Left Arm', nameZh: '左臂', group: 'body', meshCols: 10, meshRows: 10, pivot: [640, 486], side: 'L' },
+  { id: 'ear_R', name: 'Right Ear', nameZh: '右耳', group: 'head', meshCols: 4, meshRows: 4, pivot: [528, 390], side: 'R' },
+  { id: 'ear_L', name: 'Left Ear', nameZh: '左耳', group: 'head', meshCols: 4, meshRows: 4, pivot: [603, 390], side: 'L' },
+  { id: 'face_base', name: 'Face Base', nameZh: '脸底', group: 'head', meshCols: 18, meshRows: 18, pivot: HEAD_PIVOT },
 ];
 
 const HI_FACE_PARTS = [
-  { id: 'nose', name: 'Nose', nameZh: '鼻子', group: 'face', meshCols: 2, meshRows: 2, pivot: [564.5, 389.5] },
+  { id: 'nose', name: 'Nose', nameZh: '鼻子', group: 'face', meshCols: 2, meshRows: 2, pivot: [566.0, 393.5] },
   { id: 'eye_R_sclera', name: 'Right Sclera', nameZh: '右眼白', group: 'face', meshCols: 8, meshRows: 4, pivot: EYE_R },
   { id: 'eye_L_sclera', name: 'Left Sclera', nameZh: '左眼白', group: 'face', meshCols: 8, meshRows: 4, pivot: EYE_L },
   { id: 'eye_R_iris', name: 'Right Iris', nameZh: '右虹膜', group: 'face', meshCols: 6, meshRows: 6, pivot: EYE_R, clipBy: 'eye_R_sclera' },
@@ -69,22 +69,22 @@ const HI_FACE_PARTS = [
   { id: 'mouth_lip_open', name: 'Open Lips', nameZh: '张嘴唇线', group: 'face', meshCols: 8, meshRows: 6, pivot: MOUTH_C },
   { id: 'mouth_pout', name: 'Pout Mouth', nameZh: '嘟嘴口型', group: 'face', meshCols: 6, meshRows: 6, pivot: MOUTH_C },
   { id: 'mouth_closed', name: 'Closed Mouth', nameZh: '闭嘴微笑', group: 'face', meshCols: 8, meshRows: 4, pivot: MOUTH_C },
-  { id: 'brow_R', name: 'Right Brow', nameZh: '右眉', group: 'face', meshCols: 8, meshRows: 2, pivot: [544.5, 362.5] },
-  { id: 'brow_L', name: 'Left Brow', nameZh: '左眉', group: 'face', meshCols: 8, meshRows: 2, pivot: [584.5, 363.0] },
+  { id: 'brow_R', name: 'Right Brow', nameZh: '右眉', group: 'face', meshCols: 8, meshRows: 2, pivot: [544.6, 362.5] },
+  { id: 'brow_L', name: 'Left Brow', nameZh: '左眉', group: 'face', meshCols: 8, meshRows: 2, pivot: [585.5, 362.8] },
 ];
 
 const FRONT_HAIR_PARTS = [
-  { id: 'hair_side_R', name: 'Right Side Hair', nameZh: '右鬓发', group: 'hair', meshCols: 10, meshRows: 14, pivot: [518, 355], side: 'R', hairMode: 'hang' },
-  { id: 'hair_side_L', name: 'Left Side Hair', nameZh: '左鬓发', group: 'hair', meshCols: 10, meshRows: 14, pivot: [620, 355], side: 'L', hairMode: 'hang' },
-  { id: 'hair_bangs', name: 'Front Bangs', nameZh: '前发刘海', group: 'hair', meshCols: 14, meshRows: 12, pivot: [568, 305], hairMode: 'hang' },
+  { id: 'hair_side_R', name: 'Right Side Hair', nameZh: '右鬓发', group: 'hair', meshCols: 10, meshRows: 14, pivot: [517, 355], side: 'R', hairMode: 'hang' },
+  { id: 'hair_side_L', name: 'Left Side Hair', nameZh: '左鬓发', group: 'hair', meshCols: 10, meshRows: 14, pivot: [614, 355], side: 'L', hairMode: 'hang' },
+  { id: 'hair_bangs', name: 'Front Bangs', nameZh: '前发刘海', group: 'hair', meshCols: 14, meshRows: 12, pivot: [565.5, 305], hairMode: 'hang' },
 ];
 
 const ANATOMY = {
   schemaVersion: 1,
   proportions: 'tall',
-  headTurn: 'analytic',
-  hairHang: true,
-  jaw: { enabled: true, style: 'standard' },
+  headRange: { x: 0.58, y: 0.55, z: 0.6 },
+  hairHang: 0.88,
+  jaw: { enabled: false },
   mouth: { style: 'standard' },
 };
 
