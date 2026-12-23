@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "blonde-tpose",
+  "creator": {
+    "name": "Aaioko",
+    "url": "https://github.com/Aaioko/langcore-live2d-studio"
+  },
+  "order": 100,
+  "accent": "#D4A574",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "license": "Attribution Non-Commercial (Prior written permission required for commercial use)",
+  "i18n": {
+    "zh-CN": {
+      "name": "金发女郎",
+      "studioTitle": "金发女郎 Studio",
+      "tagline": "自定义立绘 · 34 件原生分层",
+      "featureHint": "支持转头、眨眼、AIUEO 口型同步与双臂肩关节摆动",
+      "keywords": "金发 blonde tpose 自定义 角色 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "金髮女郎",
+      "studioTitle": "金髮女郎 Studio",
+      "tagline": "自訂立繪 · 34 件原生分層",
+      "featureHint": "支援轉頭、眨眼、AIUEO 口型同步與雙臂肩關節擺動",
+      "keywords": "金髮 blonde tpose 自訂 角色 換角色 switch character"
+    },
+    "en": {
+      "name": "Blonde Muse",
+      "studioTitle": "Blonde Muse Studio",
+      "tagline": "Custom Rig · 34 Native Layers",
+      "featureHint": "Full head turns, blinking, AIUEO lip sync & articulated T-pose arms",
+      "keywords": "blonde tpose custom character switch character"
+    },
+    "ja": {
+      "name": "ブロンド・ミューズ",
+      "studioTitle": "ブロンド・ミューズ Studio",
+      "tagline": "カスタムリグ · 34パーツ",
+      "featureHint": "頭部回転・まばたき・AIUEOリップシンク・腕の揺れに対応",
+      "keywords": "ブロンド blonde tpose カスタム キャラ切替"
+    },
+    "ko": {
+      "name": "블론드 뮤즈",
+      "studioTitle": "블론드 뮤즈 Studio",
+      "tagline": "커스텀 리그 · 34파츠",
+      "featureHint": "머리 회전·눈 깜빡임·AIUEO 립싱크·양팔 관절 움직임 지원",
+      "keywords": "블론드 blonde tpose 커스텀 캐릭터 전환"
+    }
+  }
+}

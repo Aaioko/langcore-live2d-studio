@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "金发女郎 Live2D 角色包",
+    "zh-TW": "金髮女郎 Live2D 角色包",
+    "en": "Blonde Muse Live2D Pack"
+  },
+  "author": "Aaioko",
+  "license": "Attribution Non-Commercial",
+  "characters": [
+    {
+      "id": "blonde-tpose",
+      "pack": "public/characters/blonde-tpose/pack.json"
+    }
+  ]
+}

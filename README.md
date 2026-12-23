@@ -12,18 +12,32 @@
   <a href="./docs/README.ko.md">한국어</a>
 </p>
 
-# LangCore Live2D Studio
+# 金髮女郎 · LangCore Live2D Studio
+
+<h3>
+  <a href="https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Aaioko/langcore-live2d-studio">▶ 點擊呢度即刻進入試玩（金髮女郎 Live2D）</a>
+  &nbsp;·&nbsp;
+  <a href="https://aaioko.github.io/langcore-live2d-studio/">▶ GitHub Pages 獨立站</a>
+  &nbsp;·&nbsp;
+  <a href="https://live2d.misakamikoto.tech/?pkg=Aaioko/langcore-live2d-studio">▶ 備用／國內線路</a>
+</h3>
+
+<p align="center">
+  <a href="https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Aaioko/langcore-live2d-studio"><img src="./public/characters/blonde-tpose/avatar.png" alt="金髮女郎 · Blonde Muse" width="160" /></a>
+</p>
+
+自訂 34 件原生透明分層 Live2D 角色（**金髮女郎 / Blonde Muse**）· 支援滑鼠／觸控轉頭、表情切換、本地鏡頭面捕、咪高峰對嘴與 3D 閃卡。
+
+---
 
 <p align="center">
   <a href="https://trendshift.io/repositories/404940"><img src="https://trendshift.io/api/badge/trendshift/repositories/404940/daily?language=JavaScript" alt="Trendshift · JavaScript 日榜第 1 名" width="250" height="55" /></a>
   <a href="https://trendshift.io/repositories/404940"><img src="https://trendshift.io/api/badge/trendshift/repositories/404940/daily" alt="Trendshift · 全语言日榜第 6 名" width="250" height="55" /></a>
   <br>
-  <sub>2026 年 12 月 10–11 日 JavaScript 日榜连续两天第一 · 12 月 10 日全语言日榜第 6 名</sub>
+  <sub>基於開源項目 Misakago/langcore-live2d-studio 構建</sub>
 </p>
 
-一张设定图，47 个图层。打开摄像头，试试转头、眨眼和微笑，让语核酱跟着你动。
-
-**[打开语核酱公益站](https://langcore-live2d-studio.togetherconsider.workers.dev/)**　·　**[国内站](https://live2d.misakamikoto.tech/)**　·　[快速开始](#start-here)　·　[角色胶囊](#characters)　·　[创意工坊](#showcase)
+**[▶ 打開金髮女郎 Studio](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Aaioko/langcore-live2d-studio)**　·　**[GitHub Pages 獨立站](https://aaioko.github.io/langcore-live2d-studio/)**　·　[快速开始](#start-here)　·　[角色胶囊](#characters)　·　[创意工坊](#showcase)
 
 **[QQ 交流群 · 1137322972](https://qm.qq.com/q/y1q9qcWsQa)**　·　**[Discord](https://discord.gg/8xuhXXWG8)**　·　[B 站](https://www.bilibili.com/video/BV1vgCez2Ekv/)　·　[X](https://x.com/misakagogogo/status/2130546112713179347)
 

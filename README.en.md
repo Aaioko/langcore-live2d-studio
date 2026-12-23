@@ -12,18 +12,32 @@
   <a href="./docs/README.ko.md">한국어</a>
 </p>
 
-# LangCore Live2D Studio
+# Blonde Muse · LangCore Live2D Studio
+
+<h3>
+  <a href="https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Aaioko/langcore-live2d-studio">▶ Play Now (Blonde Muse Live2D)</a>
+  &nbsp;·&nbsp;
+  <a href="https://aaioko.github.io/langcore-live2d-studio/">▶ GitHub Pages Standalone Site</a>
+  &nbsp;·&nbsp;
+  <a href="https://live2d.misakamikoto.tech/?pkg=Aaioko/langcore-live2d-studio">▶ Mirror Site</a>
+</h3>
+
+<p align="center">
+  <a href="https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Aaioko/langcore-live2d-studio"><img src="./public/characters/blonde-tpose/avatar.png" alt="Blonde Muse" width="160" /></a>
+</p>
+
+Custom 34-layer native RGBA WebGL2 Live2D character (**Blonde Muse**) · Full head turns, expressions, local webcam ARKit 52 face tracking, mic lip-sync, and 3D holo card.
+
+---
 
 <p align="center">
   <a href="https://trendshift.io/repositories/404940"><img src="https://trendshift.io/api/badge/trendshift/repositories/404940/daily?language=JavaScript" alt="Trendshift · #1 on the daily JavaScript chart" width="250" height="55" /></a>
   <a href="https://trendshift.io/repositories/404940"><img src="https://trendshift.io/api/badge/trendshift/repositories/404940/daily" alt="Trendshift · #6 overall on the daily chart" width="250" height="55" /></a>
   <br>
-  <sub>Dec 10–11, 2026 · #1 in JavaScript two days in a row · #6 overall on Dec 10</sub>
+  <sub>Built with Misakago/langcore-live2d-studio</sub>
 </p>
 
-One character sheet, 47 layers. Turn on your camera and watch LangCore follow your head turns, blinks and smiles.
-
-**[Open LangCore Studio](https://langcore-live2d-studio.togetherconsider.workers.dev/)**　·　**[Mainland China site](https://live2d.misakamikoto.tech/)**　·　[Quick Start](#start-here)　·　[Character gallery](#characters)　·　[Community Workshop](#showcase)
+**[▶ Play Blonde Muse Studio](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Aaioko/langcore-live2d-studio)**　·　**[GitHub Pages Site](https://aaioko.github.io/langcore-live2d-studio/)**　·　[Quick Start](#start-here)　·　[Character gallery](#characters)　·　[Community Workshop](#showcase)
 
 **[QQ group · 1137322972](https://qm.qq.com/q/y1q9qcWsQa)**　·　**[Discord](https://discord.gg/8xuhXXWG8)**　·　[Bilibili](https://www.bilibili.com/video/BV1vgCez2Ekv/)　·　[X](https://x.com/misakagogogo/status/2130546112713179347)
 
